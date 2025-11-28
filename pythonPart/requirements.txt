@@ -1,0 +1,7 @@
+pyserial
+pyaudio
+pydub
+numpy
+matplotlib
+PyQt5
+opencv-python
